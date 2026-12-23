@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Visit Sa Palomera",
+        "category": "Nature",
+        "description": "Walk around the iconic rock where the Costa Brava begins.",
+        "duration": "30 min",
+        "image": "sa-palomera.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Explore Marimurtra",
+        "category": "Nature",
+        "description": "Discover one of the most beautiful botanical gardens in the Mediterranean.",
+        "duration": "2 hours",
+        "image": "marimurtra.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Visit Sant Joan Castle",
+        "category": "Culture",
+        "description": "Enjoy panoramic views of Blanes from its historic castle.",
+        "duration": "1 hour",
+        "image": "sant-joan.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Relax at Cala Sant Francesc",
+        "category": "Beach",
+        "description": "Spend some time relaxing in a beautiful Mediterranean cove.",
+        "duration": "2 hours",
+        "image": "cala-sant-francesc.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Enjoy the fireworks",
+        "category": "Events",
+        "description": "Experience the international fireworks competition held in July.",
+        "duration": "1 hour",
+        "image": "fireworks.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Taste local gastronomy",
+        "category": "Gastronomy",
+        "description": "Discover fresh seafood and traditional Mediterranean cuisine.",
+        "duration": "2 hours",
+        "image": "gastronomy.jpg"
+    }
+]
