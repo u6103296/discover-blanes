@@ -11,7 +11,7 @@ The main objective of the website is to promote tourism in Blanes through multim
 
 - Tourist information about Blanes.
 - Photographs of local tourist attractions.
-- 48-second promotional video.
+- 50-second promotional video.
 - 37-second audio recording of the sea.
 - Selection of six different tourist activities.
 - Personal itinerary management.
