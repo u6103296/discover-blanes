@@ -1,37 +1,36 @@
-# Discover Blanes
 
-Where the Costa Brava begins.
+# Discover Blanes - Where the Costa Brava begins
 
 ## Description
 
-Discover Blanes is an interactive tourism website developed
-as part of the Multimedia and User Interfaces course at
-the University of Girona.
+Discover Blanes is an interactive tourism website developed as part of the Multimèdia i Interfícies d'Usuari course at the UdG.
 
-The website allows users to discover Blanes through images,
-video and audio, explore tourist activities and create
-their own personal itinerary.
+The main objective of the website is to promote tourism in Blanes through multimedia content and allow visitors to plan their visit by creating a personal itinerary.
 
 ## Features
 
 - Tourist information about Blanes.
-- Multimedia content.
-- Interactive activity selection.
+- Photographs of local tourist attractions.
+- 48-second promotional video.
+- 37-second audio recording of the sea.
+- Selection of six different tourist activities.
 - Personal itinerary management.
-- Responsive design.
+- Automatic activity counter and duplicate prevention.
 - Basic accessibility features.
 
 ## Technologies
 
 - React
 - JavaScript
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JSON
 
 ## Installation and execution
 
-Install the dependencies:
+Node.js and npm must be installed.
+
+Open a terminal in the project folder and install the dependencies:
 
     npm install
 
@@ -39,11 +38,7 @@ Start the application:
 
     npm start
 
-Open http://localhost:3000 in your browser.
-
-## Production build
-
-    npm run build
+The website will be available at http://localhost:3000.
 
 ## Project structure
 
@@ -56,7 +51,8 @@ Open http://localhost:3000 in your browser.
 
 ## Author
 
-Arnau López i Vega
-Multimedia and User Interfaces (MIU)
-University of Girona (UdG)
+**Arnau López i Vega**
+
+Multimèdia i Interfícies d'Usuari (MIU)  
+Universitat de Girona (UdG)  
 Academic year 2026–2027
